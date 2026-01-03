@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Bamboo Furniture | Sustainable Home Solutions</title>
+    <meta name="description"
+        content="Shop our premium collection of sustainable bamboo chairs, tables, and furniture. Eco-friendly designs for the modern home.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .premium-shadow {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(255, 255, 255, 0.05);
+        }
+
+        .elegant-border {
+            border: 1px solid rgba(34, 197, 94, 0.1);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.1) 100%);
+        }
+
+        .category-hover {
+            transition: all 0.3s ease;
+        }
+
+        .category-hover:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+
+<body class="bg-stone-50 text-zinc-800">
+    <!-- Header -->
+    <header class="sticky top-0 glass-effect border-b elegant-border z-50">
+        <div class="max-w-8xl mx-auto px-6 lg:px-12">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <div class="flex items-center space-x-3">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-br from-green-600 to-green-800 rounded-full flex items-center justify-center shadow-lg">
+                            <div class="w-5 h-5 border-2 border-white rounded-full opacity-90"></div>
+                        </div>
+                        <div>
+                            <div class="font-bold text-xl text-zinc-900 tracking-tight">Bamboo</div>
+                            <div class="text-xs text-green-700 font-medium tracking-widest -mt-0.5">FURNITURE</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden lg:flex space-x-12">
+                    <a href="index.html"
+                        class="text-zinc-600 hover:text-zinc-900 transition-all duration-300 font-medium text-sm tracking-wide relative hover:after:w-full after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-green-700 after:rounded-full after:transition-all after:duration-300">HOME</a>
+                    <a href="about.html"
+                        class="text-zinc-600 hover:text-zinc-900 transition-all duration-300 font-medium text-sm tracking-wide relative hover:after:w-full after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-green-700 after:rounded-full after:transition-all after:duration-300">ABOUT
+                        US</a>
+                    <a href="collections.html"
+                        class="text-zinc-600 hover:text-zinc-900 transition-all duration-300 font-medium text-sm tracking-wide relative hover:after:w-full after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-green-700 after:rounded-full after:transition-all after:duration-300">COLLECTIONS</a>
+                    <a href="shop.html"
+                        class="text-zinc-900 font-medium text-sm tracking-wide relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-green-700 after:rounded-full">SHOP</a>
+                    <a href="contact.html"
+                        class="text-zinc-600 hover:text-zinc-900 transition-all duration-300 font-medium text-sm tracking-wide relative hover:after:w-full after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-green-700 after:rounded-full after:transition-all after:duration-300">CONTACT</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-xl hover:bg-stone-100/70 transition-colors">
+                    <svg class="w-6 h-6 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Icons -->
+                <div class="flex items-center space-x-2">
+                    <button id="searchBtn"
+                        class="p-3 hover:bg-stone-100/70 rounded-xl transition-all duration-300 group">
+                        <svg class="w-5 h-5 text-zinc-600 group-hover:text-zinc-900 transition-colors" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                    <button id="profileBtn"
+                        class="p-3 hover:bg-stone-100/70 rounded-xl transition-all duration-300 group">
+                        <svg class="w-5 h-5 text-zinc-600 group-hover:text-zinc-900 transition-colors" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </button>
+                    <button id="cartBtn"
+                        class="p-3 hover:bg-stone-100/70 rounded-xl transition-all duration-300 group relative">
+                        <svg class="w-5 h-5 text-zinc-600 group-hover:text-zinc-900 transition-colors" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z">
+                            </path>
+                        </svg>
+                        <span id="cartCount"
+                            class="absolute -top-1 -right-1 bg-green-700 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-medium shadow-lg">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobileMenu" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 lg:hidden hidden">
+        <div class="fixed inset-y-0 right-0 w-full max-w-sm bg-white shadow-xl">
+            <div class="flex items-center justify-between p-6 border-b elegant-border">
+                <div class="flex items-center space-x-3">
+                    <div
+                        class="w-8 h-8 bg-gradient-to-br from-green-600 to-green-800 rounded-full flex items-center justify-center">
+                        <div class="w-4 h-4 border-2 border-white rounded-full opacity-90"></div>
+                    </div>
+                    <div>
+                        <div class="font-bold text-lg text-zinc-900">Bamboo</div>
+                        <div class="text-xs text-green-700 font-medium -mt-0.5">FURNITURE</div>
+                    </div>
+                </div>
+                <button id="closeMobileMenu" class="p-2 hover:bg-stone-100 rounded-xl transition-colors">
+                    <svg class="w-6 h-6 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+            <nav class="p-6 space-y-4">
+                <a href="index.html"
+                    class="block py-3 px-4 text-zinc-600 hover:text-zinc-900 hover:bg-stone-50 rounded-xl transition-colors">HOME</a>
+                <a href="about.html"
+                    class="block py-3 px-4 text-zinc-600 hover:text-zinc-900 hover:bg-stone-50 rounded-xl transition-colors">ABOUT
+                    US</a>
+                <a href="collections.html"
+                    class="block py-3 px-4 text-zinc-600 hover:text-zinc-900 hover:bg-stone-50 rounded-xl transition-colors">COLLECTIONS</a>
+                <a href="shop.html" class="block py-3 px-4 text-zinc-900 font-medium bg-green-50 rounded-xl">SHOP</a>
+                <a href="contact.html"
+                    class="block py-3 px-4 text-zinc-600 hover:text-zinc-900 hover:bg-stone-50 rounded-xl transition-colors">CONTACT</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-80 bg-gradient-to-br from-stone-100 via-stone-50 to-green-50/30 overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center opacity-90"
+            style="background-image: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');">
+        </div>
+        <div class="hero-gradient absolute inset-0"></div>
+        <div class="relative z-10 flex items-center justify-center h-full">
+            <div class="text-center text-white space-y-6">
+                <h1 class="text-6xl lg:text-7xl font-light leading-tight tracking-tight">
+                    Shop With <span class="font-semibold italic text-green-100">Category</span>
+                </h1>
+                <nav class="flex justify-center text-lg font-light">
+                    <a href="index.html" class="hover:text-green-200 transition-colors">Home</a>
+                    <span class="mx-4 text-green-200">/</span>
+                    <span class="text-green-100">Shop</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="py-20 bg-white">
+        <div class="max-w-8xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <div class="flex items-center justify-center space-x-4 mb-6">
+                    <div class="w-16 h-px bg-gradient-to-r from-transparent via-green-700 to-transparent"></div>
+                    <span class="text-green-700 font-medium text-sm tracking-widest uppercase">Browse Categories</span>
+                    <div class="w-16 h-px bg-gradient-to-r from-transparent via-green-700 to-transparent"></div>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-light text-zinc-900 leading-tight tracking-tight">
+                    Find Your Perfect <span class="font-semibold italic text-green-700">Piece</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-5 gap-8">
+                <button
+                    class="category-btn category-hover flex flex-col items-center p-8 rounded-3xl bg-gradient-to-br from-stone-50 to-green-50/30 hover:from-green-700 hover:to-green-800 transition-all duration-500 group premium-shadow hover:shadow-2xl"
+                    data-category="dining">
+                    <div
+                        class="w-20 h-20 mb-6 bg-white/80 backdrop-blur-sm rounded-2xl flex items-center justify-center group-hover:bg-white group-hover:scale-110 transition-all duration-300 shadow-lg">
+                        <svg class="w-10 h-10 text-green-700 group-hover:text-green-800 transition-colors" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2-2z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 15v4"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 15v4"></path>
+                        </svg>
+                    </div>
+                    <span class="font-semibold text-lg text-zinc-900 group-hover:text-white transition-colors">Dining
+                        Room</span>
+                    <span class="text-sm text-zinc-600 group-hover:text-green-100 transition-colors mt-1">Tables &
+                        Chairs</span>
+                </button>
+
+                <button
+                    class="category-btn category-hover flex flex-col items-center p-8 rounded-3xl bg-gradient-to-br from-stone-50 to-green-50/30 hover:from-green-700 hover:to-green-800 transition-all duration-500 group premium-shadow hover:shadow-2xl"
+                    data-category="bedroom">
+                    <div
+                        class="w-20 h-20 mb-6 bg-white/80 backdrop-blur-sm rounded-2xl flex items-center justify-center group-hover:bg-white group-hover:scale-110 transition-all duration-300 shadow-lg">
+                        <svg class="w-10 h-10 text-green-700 group-hover:text-green-800 transition-colors" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z">
+                            </path>
+                        </svg>
+                    </div>
+                    <span
+                        class="font-semibold text-lg text-zinc-900 group-hover:text-white transition-colors">Bedroom</span>
+                    <span class="text-sm text-zinc-600 group-hover:text-green-100 transition-colors mt-1">Beds &
+                        Storage</span>
+                </button>
+
+                <button
+                    class="category-btn category-hover flex flex-col items-center p-8 rounded-3xl bg-gradient-to-br from-stone-50 to-green-50/30 hover:from-green-700 hover:to-green-800 transition-all duration-500 group premium-shadow hover:shadow-2xl"
+                    data-category="kitchen">
+                    <div
+                        class="w-20 h-20 mb-6 bg-white/80 backdrop-blur-sm rounded-2xl flex items-center justify-center group-hover:bg-white group-hover:scale-110 transition-all duration-300 shadow-lg">
+                        <svg class="w-10 h-10 text-green-700 group-hover:text-green-800 transition-colors" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16">
+                            </path>
+                        </svg>
+                    </div>
+                    <span
+                        class="font-semibold text-lg text-zinc-900 group-hover:text-white transition-colors">Kitchen</span>
+                    <span class="text-sm text-zinc-600 group-hover:text-green-100 transition-colors mt-1">Cabinets &
+                        Islands</span>
+                </button>
+
+                <button
+                    class="category-btn category-hover flex flex-col items-center p-8 rounded-3xl bg-gradient-to-br from-stone-50 to-green-50/30 hover:from-green-700 hover:to-green-800 transition-all duration-500 group premium-shadow hover:shadow-2xl"
+                    data-category="office">
+                    <div
+                        class="w-20 h-20 mb-6 bg-white/80 backdrop-blur-sm rounded-2xl flex items-center justify-center group-hover:bg-white group-hover:scale-110 transition-all duration-300 shadow-lg">
+                        <svg class="w-10 h-10 text-green-700 group-hover:text-green-800 transition-colors" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2">
+                            </path>
+                        </svg>
+                    </div>
+                    <span
+                        class="font-semibold text-lg text-zinc-900 group-hover:text-white transition-colors">Office</span>
+                    <span class="text-sm text-zinc-600 group-hover:text-green-100 transition-colors mt-1">Desks &
+                        Chairs</span>
+                </button>
+
+                <button
+                    class="category-btn category-hover flex flex-col items-center p-8 rounded-3xl bg-gradient-to-br from-stone-50 to-green-50/30 hover:from-green-700 hover:to-green-800 transition-all duration-500 group premium-shadow hover:shadow-2xl"
+                    data-category="outdoor">
+                    <div
+                        class="w-20 h-20 mb-6 bg-white/80 backdrop-blur-sm rounded-2xl flex items-center justify-center group-hover:bg-white group-hover:scale-110 transition-all duration-300 shadow-lg">
+                        <svg class="w-10 h-10 text-green-700 group-hover:text-green-800 transition-colors" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z">
+                            </path>
+                        </svg>
+                    </div>
+                    <span
+                        class="font-semibold text-lg text-zinc-900 group-hover:text-white transition-colors">Outdoor</span>
+                    <span class="text-sm text-zinc-600 group-hover:text-green-100 transition-colors mt-1">Patio &
+                        Garden</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters and Results -->
+    <section class="py-16 bg-gradient-to-br from-stone-50 to-green-50/20">
+        <div class="max-w-8xl mx-auto px-6 lg:px-12">
+            <!-- Results Header -->
+            <div class="flex items-center justify-between mb-12">
+                <div>
+                    <p class="text-lg text-zinc-600 font-light">Showing <span
+                            class="font-semibold text-zinc-900">1-12</span> of <span
+                            class="font-semibold text-zinc-900">240</span> results</p>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-zinc-600 font-medium">Sort by:</span>
+                    <select
+                        class="bg-white border elegant-border rounded-xl px-4 py-2 text-zinc-800 focus:ring-2 focus:ring-green-700 focus:border-green-700 transition-all duration-300">
+                        <option>Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest</option>
+                        <option>Best Rated</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Active Filters -->
+            <div class="mb-12">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="font-semibold text-lg text-zinc-900">Active Filters:</h3>
+                    <button class="text-green-700 hover:text-green-800 transition-colors font-medium"
+                        onclick="clearAllFilters()">Clear All</button>
+                </div>
+                <div id="activeFilters" class="flex flex-wrap gap-3">
+                    <span
+                        class="filter-tag bg-green-700 text-white px-4 py-2 rounded-full text-sm flex items-center font-medium shadow-lg">
+                        Bamboo
+                        <button class="ml-3 hover:bg-green-800 rounded-full p-1 transition-colors"
+                            onclick="removeFilter('bamboo')">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </span>
+                    <span
+                        class="filter-tag bg-green-700 text-white px-4 py-2 rounded-full text-sm flex items-center font-medium shadow-lg">
+                        Living Room
+                        <button class="ml-3 hover:bg-green-800 rounded-full p-1 transition-colors"
+                            onclick="removeFilter('living-room')">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </span>
+                    <span
+                        class="filter-tag bg-green-700 text-white px-4 py-2 rounded-full text-sm flex items-center font-medium shadow-lg">
+                        New Collection
+                        <button class="ml-3 hover:bg-green-800 rounded-full p-1 transition-colors"
+                            onclick="removeFilter('new-collection')">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- Product Card 1 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow cursor-pointer"
+                    onclick="window.location.href='product-details.html'">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Amaretto Armchair" class="w-full h-64 object-cover">
+                        <button
+                            class="absolute top-4 right-4 p-2 bg-white/80 backdrop-blur-sm rounded-full hover:bg-white transition-colors">
+                            <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                                </path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-lg mb-1">Amaretto Armchair</h3>
+                        <p class="text-zinc-600 text-sm mb-3">Armchair</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-yellow-400">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current text-stone-300" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-zinc-600 ml-2">4.7</span>
+                        </div>
+                        <p class="text-xl font-semibold text-zinc-800">$280.00</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow cursor-pointer"
+                    onclick="window.location.href='product-details.html'">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Aria Chair" class="w-full h-64 object-cover">
+                        <button
+                            class="absolute top-4 right-4 p-2 bg-white/80 backdrop-blur-sm rounded-full hover:bg-white transition-colors">
+                            <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                                </path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-lg mb-1">Aria Chair</h3>
+                        <p class="text-zinc-600 text-sm mb-3">Chair</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-yellow-400">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current text-stone-300" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-zinc-600 ml-2">4.7</span>
+                        </div>
+                        <p class="text-xl font-semibold text-zinc-800">$190.00</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow cursor-pointer"
+                    onclick="window.location.href='product-details.html'">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1549497538-303791108f95?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Oslo Side Table" class="w-full h-64 object-cover">
+                        <button
+                            class="absolute top-4 right-4 p-2 bg-white/80 backdrop-blur-sm rounded-full hover:bg-white transition-colors">
+                            <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                                </path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-lg mb-1">Oslo Side Table</h3>
+                        <p class="text-zinc-600 text-sm mb-3">Table</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-yellow-400">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current text-stone-300" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-zinc-600 ml-2">4.7</span>
+                        </div>
+                        <p class="text-xl font-semibold text-zinc-800">$120.00</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow cursor-pointer"
+                    onclick="window.location.href='product-details.html'">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Soho Armchair" class="w-full h-64 object-cover">
+                        <button
+                            class="absolute top-4 right-4 p-2 bg-white/80 backdrop-blur-sm rounded-full hover:bg-white transition-colors">
+                            <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                                </path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-lg mb-1">Soho Armchair</h3>
+                        <p class="text-zinc-600 text-sm mb-3">Armchair</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-yellow-400">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-zinc-600 ml-2">4.8</span>
+                        </div>
+                        <p class="text-xl font-semibold text-zinc-800">$340.00</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow cursor-pointer"
+                    onclick="window.location.href='product-details.html'">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Modern Stool" class="w-full h-64 object-cover">
+                        <button
+                            class="absolute top-4 right-4 p-2 bg-white/80 backdrop-blur-sm rounded-full hover:bg-white transition-colors">
+                            <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                                </path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-lg mb-1">Modern Stool</h3>
+                        <p class="text-zinc-600 text-sm mb-3">Stool</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-yellow-400">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-zinc-600 ml-2">4.9</span>
+                        </div>
+                        <p class="text-xl font-semibold text-zinc-800">$85.00</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Wooden Bench" class="w-full h-64 object-cover">
+                        <button
+                            class="absolute top-4 right-4 p-2 bg-white/80 backdrop-blur-sm rounded-full hover:bg-white transition-colors">
+                            <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                                </path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-lg mb-1">Wooden Bench</h3>
+                        <p class="text-zinc-600 text-sm mb-3">Bench</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-yellow-400">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                                <svg class="w-4 h-4 fill-current text-stone-300" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-zinc-600 ml-2">4.6</span>
+                        </div>
+                        <p class="text-xl font-semibold text-zinc-800">$220.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center mt-12">
+                <nav class="flex items-center space-x-2">
+                    <button class="p-2 border border-stone-300 rounded-lg hover:bg-stone-100 transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <button class="px-4 py-2 bg-green-700 text-white rounded-lg">1</button>
+                    <button
+                        class="px-4 py-2 border border-stone-300 rounded-lg hover:bg-stone-100 transition-colors">2</button>
+                    <button
+                        class="px-4 py-2 border border-stone-300 rounded-lg hover:bg-stone-100 transition-colors">3</button>
+                    <span class="px-2">...</span>
+                    <button
+                        class="px-4 py-2 border border-stone-300 rounded-lg hover:bg-stone-100 transition-colors">20</button>
+                    <button class="p-2 border border-stone-300 rounded-lg hover:bg-stone-100 transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-800 text-white py-16">
+        <div class="max-w-8xl mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-8 h-8 bg-green-700 rounded-full flex items-center justify-center">
+                            <div class="w-4 h-4 border-2 border-white rounded-full"></div>
+                        </div>
+                        <div>
+                            <div class="font-bold text-lg">Bamboo</div>
+                            <div class="text-xs text-zinc-400 -mt-1">FURNITURE</div>
+                        </div>
+                    </div>
+                    <p class="text-zinc-400 leading-relaxed">Creating sustainable furniture that harmonizes style and
+                        environmental awareness.</p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-zinc-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Press</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Shop</h3>
+                    <ul class="space-y-2 text-zinc-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Collections</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Chairs</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Tables</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Storage</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Connect</h3>
+                    <ul class="space-y-2 text-zinc-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">LinkedIn</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Newsletter</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-zinc-700 mt-12 pt-8 text-center text-zinc-400">
+                <p>&copy; 2024 Bamboo Furniture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal -->
+    <div id="searchModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden">
+        <div class="flex items-start justify-center min-h-screen pt-20 px-4">
+            <div class="bg-white rounded-3xl p-8 w-full max-w-2xl premium-shadow">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="text-2xl font-semibold text-zinc-900">Search Products</h3>
+                    <button id="closeSearch" class="p-2 hover:bg-stone-100 rounded-xl transition-colors">
+                        <svg class="w-6 h-6 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="relative mb-6">
+                    <input type="text" id="searchInput" placeholder="Search for bamboo furniture..."
+                        class="w-full px-6 py-4 border-2 elegant-border rounded-2xl focus:ring-2 focus:ring-green-700 focus:border-green-700 transition-all duration-300 text-lg">
+                    <svg class="absolute right-4 top-1/2 transform -translate-y-1/2 w-6 h-6 text-zinc-400" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                </div>
+                <div id="searchResults" class="space-y-4 max-h-96 overflow-y-auto">
+                    <div class="text-zinc-500 text-center py-8">Start typing to search for products...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div id="profileModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen px-4">
+            <div class="bg-white rounded-3xl p-8 w-full max-w-md premium-shadow">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="text-2xl font-semibold text-zinc-900">Account</h3>
+                    <button id="closeProfile" class="p-2 hover:bg-stone-100 rounded-xl transition-colors">
+                        <svg class="w-6 h-6 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="space-y-4">
+                    <button
+                        class="w-full bg-green-700 text-white py-3 px-6 rounded-2xl hover:bg-green-800 transition-colors font-medium">
+                        Sign In
+                    </button>
+                    <button
+                        class="w-full border-2 border-green-700 text-green-700 py-3 px-6 rounded-2xl hover:bg-green-50 transition-colors font-medium">
+                        Create Account
+                    </button>
+                    <div class="text-center text-sm text-zinc-500 pt-4">
+                        <a href="#" class="hover:text-green-700 transition-colors">Forgot Password?</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden">
+        <div class="flex items-center justify-end min-h-screen">
+            <div class="bg-white h-full w-full max-w-md premium-shadow overflow-y-auto">
+                <div class="p-6 border-b elegant-border sticky top-0 bg-white z-10">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-2xl font-semibold text-zinc-900">Shopping Cart</h3>
+                        <button id="closeCart" class="p-2 hover:bg-stone-100 rounded-xl transition-colors">
+                            <svg class="w-6 h-6 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div id="cartItems" class="p-6 space-y-4 flex-1">
+                    <div class="text-center text-zinc-500 py-12">
+                        <svg class="w-16 h-16 mx-auto mb-4 text-zinc-300" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Your cart is empty</p>
+                        <p class="text-sm">Add some beautiful bamboo furniture to get started!</p>
+                    </div>
+                </div>
+                <div id="cartFooter" class="p-6 border-t elegant-border bg-white sticky bottom-0 hidden">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between text-lg font-semibold">
+                            <span>Total:</span>
+                            <span id="cartTotal">$0.00</span>
+                        </div>
+                        <button
+                            class="w-full bg-green-700 text-white py-3 px-6 rounded-2xl hover:bg-green-800 transition-colors font-medium">
+                            Checkout
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/common.js"></script>
+    <script>
+        // Shop specific logic (Add to Cart functionality)
+        function handleAddToCart(productId) {
+            addToCart(productId, 1);
+        }
+    </script>
+</body>
+
+</html>
